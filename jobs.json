@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:00:07.185307+00:00",
+  "generated_at": "2026-12-01T03:17:50.976986+00:00",
   "criteria": {
     "freshness_hours": 48,
     "salary_floor": 75000,
@@ -8,20 +8,123 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1138256",
-      "title": "Senior Account Manager â Environmental Analytical Services",
-      "company": "SGS",
-      "location": "US Only",
-      "work_mode": "Remote",
-      "posted": "2026-11-28",
+      "id": "md-26-005478-0043",
+      "title": "PROGRAM MANAGER III (Project Management Office Manager)",
+      "company": "State of Maryland",
+      "location": "Maryland",
+      "work_mode": "See posting",
+      "posted": "2026-11-30",
       "verified_fresh": true,
-      "salary": "$85,000–$110,000",
-      "salary_min": 85000,
-      "track": "Technology / IT Operations",
-      "fit": 80,
-      "source": "Remote OK public job feed",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256",
-      "req": "",
+      "salary": "$93,138- $113,540.00 yr., with potential growth to $146,833.00 yr.",
+      "salary_min": 93138,
+      "track": "Program / Project",
+      "fit": 99,
+      "source": "State of Maryland official careers",
+      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005478&R3=0043",
+      "req": "26-005478-0043",
+      "why": [
+        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
+        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
+        "Connects well with your healthcare, population-health, and community-health background."
+      ],
+      "gaps": [
+        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
+      ],
+      "keywords": [
+        "program manager",
+        "project manager",
+        "project management",
+        "strategy",
+        "continuous improvement",
+        "stakeholder",
+        "contracts",
+        "analytics"
+      ],
+      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
+      "cover": "I am interested in the PROGRAM MANAGER III (Project Management Office Manager) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "status": "New"
+    },
+    {
+      "id": "md-26-005055-0018",
+      "title": "Autism Waiver Provider Liaison (Education Program Specialist I)",
+      "company": "State of Maryland",
+      "location": "Maryland",
+      "work_mode": "See posting",
+      "posted": "2026-11-30",
+      "verified_fresh": true,
+      "salary": "$93,138 - $120,491 with progression to $146, 883",
+      "salary_min": 93138,
+      "track": "Healthcare / Public Health",
+      "fit": 91,
+      "source": "State of Maryland official careers",
+      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005055&R3=0018",
+      "req": "26-005055-0018",
+      "why": [
+        "Strong overlap with your senior operations leadership and process-improvement background.",
+        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
+        "Connects well with your healthcare, population-health, and community-health background."
+      ],
+      "gaps": [
+        "SAP is mentioned and is not currently listed on your résumé."
+      ],
+      "keywords": [
+        "operations",
+        "continuous improvement",
+        "public health",
+        "contracts",
+        "service delivery"
+      ],
+      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
+      "cover": "I am interested in the Autism Waiver Provider Liaison (Education Program Specialist I) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "status": "New"
+    },
+    {
+      "id": "md-26-005472-0014",
+      "title": "Contract Monitoring and Compliance Manager (ADMINISTRATIVE PROGRAM MANAGER I)",
+      "company": "State of Maryland",
+      "location": "Maryland",
+      "work_mode": "See posting",
+      "posted": "2026-11-30",
+      "verified_fresh": true,
+      "salary": "$81,750.00 - $105,759.00/year with potential growth up to $128,924.00",
+      "salary_min": 81750,
+      "track": "Program / Project",
+      "fit": 82,
+      "source": "State of Maryland official careers",
+      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005472&R3=0014",
+      "req": "26-005472-0014",
+      "why": [
+        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
+        "Connects well with your healthcare, population-health, and community-health background."
+      ],
+      "gaps": [
+        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
+      ],
+      "keywords": [
+        "program manager",
+        "performance management",
+        "contracts",
+        "dashboard"
+      ],
+      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
+      "cover": "I am interested in the Contract Monitoring and Compliance Manager (ADMINISTRATIVE PROGRAM MANAGER I) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "status": "New"
+    },
+    {
+      "id": "md-26-005479-0034",
+      "title": "Assistant Director (Program Manager IV) (Compliance Division)",
+      "company": "State of Maryland",
+      "location": "Maryland",
+      "work_mode": "See posting",
+      "posted": "2026-11-30",
+      "verified_fresh": true,
+      "salary": "$99,442.00 - $156,822.00/year",
+      "salary_min": 99442,
+      "track": "Program / Project",
+      "fit": 78,
+      "source": "State of Maryland official careers",
+      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005479&R3=0034",
+      "req": "26-005479-0034",
       "why": [
         "Strong overlap with your senior operations leadership and process-improvement background.",
         "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
@@ -32,13 +135,41 @@
       ],
       "keywords": [
         "operations",
-        "project management",
+        "program manager",
+        "contracts"
+      ],
+      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
+      "cover": "I am interested in the Assistant Director (Program Manager IV) (Compliance Division) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "status": "New"
+    },
+    {
+      "id": "md-26-004543-0002",
+      "title": "FINANCIAL COMPLIANCE AUDITOR PROGRAM SUPERVISOR (Compliance Division)",
+      "company": "State of Maryland",
+      "location": "Maryland",
+      "work_mode": "See posting",
+      "posted": "2026-11-30",
+      "verified_fresh": true,
+      "salary": "$81,750.00- $88,490.00/ year with the potential to grow to $128,924.00/year over time",
+      "salary_min": 81750,
+      "track": "Technology / IT Operations",
+      "fit": 65,
+      "source": "State of Maryland official careers",
+      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=004543&R3=0002",
+      "req": "26-004543-0002",
+      "why": [
+        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
+        "Matches your grant administration, review, compliance, and reporting experience."
+      ],
+      "gaps": [
+        "This is a stretch match; review the mandatory qualifications carefully before applying."
+      ],
+      "keywords": [
         "contracts",
-        "service delivery",
         "it program"
       ],
       "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Senior Account Manager â Environmental Analytical Services opportunity with SGS because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "cover": "I am interested in the FINANCIAL COMPLIANCE AUDITOR PROGRAM SUPERVISOR (Compliance Division) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
       "status": "New"
     }
   ]
