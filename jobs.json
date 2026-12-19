@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:55:11.964583+00:00",
+  "generated_at": "2026-12-19T17:23:12.916546+00:00",
   "criteria": {
     "freshness_hours": 48,
     "salary_floor": 75000,
@@ -8,237 +8,38 @@
   },
   "jobs": [
     {
-      "id": "md-26-005478-0046",
-      "title": "Reemployment Program Director (PROGRAM MANAGER III)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-17",
-      "verified_fresh": true,
-      "salary": "$93,138.00 - $120,491.00/ year, with potential growth to $146,883.00/ year",
-      "salary_min": 93138,
-      "track": "Workforce / Strategic Programs",
-      "fit": 99,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005478&R3=0046",
-      "req": "26-005478-0046",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "operations",
-        "program manager",
-        "strategic initiatives",
-        "workforce development",
-        "process improvement",
-        "continuous improvement",
-        "performance management",
-        "stakeholder",
-        "contracts",
-        "service delivery"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Reemployment Program Director (PROGRAM MANAGER III) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-005477-0043",
-      "title": "PROGRAM MANAGER II (State Fire Supervisor)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-17",
-      "verified_fresh": true,
-      "salary": "$87,253.00 - $137,603.00/year",
-      "salary_min": 87253,
-      "track": "Communications / External Affairs",
-      "fit": 94,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005477&R3=0043",
-      "req": "26-005477-0043",
-      "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Leverages your communications education and executive/public communications experience.",
-        "Matches your grant administration, review, compliance, and reporting experience."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "program manager",
-        "program management",
-        "grants",
-        "grant management",
-        "contracts"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the PROGRAM MANAGER II (State Fire Supervisor) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-004533-0009",
-      "title": "Executive Director, Office of Audits (Fiscal Services Administrator VI)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-17",
-      "verified_fresh": true,
-      "salary": "$113,157 - $161,628",
-      "salary_min": 113157,
-      "track": "Technology / IT Operations",
-      "fit": 92,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=004533&R3=0009",
-      "req": "26-004533-0009",
-      "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Matches your grant administration, review, compliance, and reporting experience."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "program manager",
-        "chief of staff",
-        "stakeholder",
-        "contracts",
-        "it program"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Executive Director, Office of Audits (Fiscal Services Administrator VI) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-005042-0001",
-      "title": "Senior Portfolio Manager/ Data Scientist ***REPOST*** (Sr. Portfolio Manager III MSRP)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-17",
-      "verified_fresh": true,
-      "salary": "$194,400.00 - $291,600.00/year",
-      "salary_min": 194400,
-      "track": "Operations Leadership",
-      "fit": 83,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005042&R3=0001",
-      "req": "26-005042-0001",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Connects well with your healthcare, population-health, and community-health background."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "operations",
-        "continuous improvement",
-        "stakeholder",
-        "contracts",
-        "analytics"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Senior Portfolio Manager/ Data Scientist ***REPOST*** (Sr. Portfolio Manager III MSRP) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-005897-0010",
-      "title": "Adult Basic Education (ABE) Teacher (TEACHER ADVANCED PROFESSIONAL CERTIFICATE)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-17",
-      "verified_fresh": true,
-      "salary": "$83,574.00 - $147,544.00/year",
-      "salary_min": 83574,
-      "track": "Workforce / Strategic Programs",
-      "fit": 77,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005897&R3=0010",
-      "req": "26-005897-0010",
-      "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Directly relevant to your workforce-development program experience in Baltimore."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "workforce development",
-        "contracts",
-        "it program"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Adult Basic Education (ABE) Teacher (TEACHER ADVANCED PROFESSIONAL CERTIFICATE) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "remoteok-1139114",
-      "title": "Head of Marketing & Communications",
-      "company": "garden3d",
-      "location": "Remote",
+      "id": "remoteok-1139208",
+      "title": "Project Manager - Business Strategy (CONTRACT)",
+      "company": "Intermedia",
+      "location": "US Only",
       "work_mode": "Remote",
-      "posted": "2026-12-17",
+      "posted": "2026-12-18",
       "verified_fresh": true,
-      "salary": "$140,000–$250,000",
-      "salary_min": 140000,
+      "salary": "$104,000–$114,400",
+      "salary_min": 104000,
       "track": "Communications / External Affairs",
-      "fit": 66,
+      "fit": 88,
       "source": "Remote OK public job feed",
-      "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
       "req": "",
       "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
         "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Leverages your communications education and executive/public communications experience."
+        "Leverages your communications education and executive/public communications experience.",
+        "Uses your established SharePoint administration and collaboration experience."
       ],
       "gaps": [
-        "This is a stretch match; review the mandatory qualifications carefully before applying."
+        "PMP is mentioned; your current résumé does not list PMP certification."
       ],
       "keywords": [
+        "project manager",
         "project management",
-        "strategy"
+        "strategy",
+        "process improvement",
+        "stakeholder",
+        "sharepoint"
       ],
       "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Head of Marketing & Communications opportunity with garden3d because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-002628-0002",
-      "title": "DJS Assistant Superintendent Residential Facility II",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-17",
-      "verified_fresh": true,
-      "salary": "$87,253.00 - $137,603.00/year",
-      "salary_min": 87253,
-      "track": "Operations Leadership",
-      "fit": 66,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002628&R3=0002",
-      "req": "26-002628-0002",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination."
-      ],
-      "gaps": [
-        "This is a stretch match; review the mandatory qualifications carefully before applying."
-      ],
-      "keywords": [
-        "operations",
-        "contracts"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the DJS Assistant Superintendent Residential Facility II opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "cover": "I am interested in the Project Manager - Business Strategy (CONTRACT) opportunity with Intermedia because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
       "status": "New"
     }
   ]
