@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:23:12.916546+00:00",
+  "generated_at": "2026-12-20T17:32:08.921869+00:00",
   "criteria": {
     "freshness_hours": 48,
     "salary_floor": 75000,
@@ -8,38 +8,36 @@
   },
   "jobs": [
     {
-      "id": "remoteok-1139208",
-      "title": "Project Manager - Business Strategy (CONTRACT)",
-      "company": "Intermedia",
+      "id": "remoteok-1139263",
+      "title": "Senior Manager, Technical Accounting",
+      "company": "NielsenIQ",
       "location": "US Only",
       "work_mode": "Remote",
-      "posted": "2026-12-18",
+      "posted": "2026-12-19",
       "verified_fresh": true,
-      "salary": "$104,000–$114,400",
-      "salary_min": 104000,
-      "track": "Communications / External Affairs",
-      "fit": 88,
+      "salary": "$114,800–$170,000",
+      "salary_min": 114800,
+      "track": "Workforce / Strategic Programs",
+      "fit": 67,
       "source": "Remote OK public job feed",
-      "url": "https://remoteOK.com/remote-jobs/remote-project-manager-business-strategy-contract-intermedia-1139208",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
       "req": "",
       "why": [
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Leverages your communications education and executive/public communications experience.",
-        "Uses your established SharePoint administration and collaboration experience."
+        "Strong overlap with your senior operations leadership and process-improvement background.",
+        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
+        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience."
       ],
       "gaps": [
-        "PMP is mentioned; your current résumé does not list PMP certification."
+        "This is a stretch match; review the mandatory qualifications carefully before applying.",
+        "SAP is mentioned and is not currently listed on your résumé."
       ],
       "keywords": [
-        "project manager",
-        "project management",
-        "strategy",
-        "process improvement",
-        "stakeholder",
-        "sharepoint"
+        "operations",
+        "strategic initiatives",
+        "analytics"
       ],
       "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Project Manager - Business Strategy (CONTRACT) opportunity with Intermedia because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "cover": "I am interested in the Senior Manager, Technical Accounting opportunity with NielsenIQ because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
       "status": "New"
     }
   ]
