@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:17:34.567029+00:00",
+  "generated_at": "2026-12-25T19:05:33.458124+00:00",
   "criteria": {
     "freshness_hours": 48,
     "salary_floor": 75000,
@@ -8,166 +8,20 @@
   },
   "jobs": [
     {
-      "id": "md-26-009609-0005",
-      "title": "DEPUTY SECRETARY FOR DEVELOPMENTAL DISABILITIES ADMINISTRATION (EXEC IX)",
-      "company": "State of Maryland",
-      "location": "Baltimore City Go Back Apply View Benefits",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
+      "id": "remoteok-1139489",
+      "title": "Senior Security Engineer",
+      "company": "Think Ahead",
+      "location": "US Only",
+      "work_mode": "Remote",
+      "posted": "2026-12-24",
       "verified_fresh": true,
-      "salary": "$146,307.00 - $220,216.00/year",
-      "salary_min": 146307,
-      "track": "Healthcare / Public Health",
-      "fit": 99,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=009609&R3=0005",
-      "req": "26-009609-0005",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Connects well with your healthcare, population-health, and community-health background."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "operations",
-        "program management",
-        "public health",
-        "healthcare administration",
-        "stakeholder",
-        "contracts",
-        "service delivery"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the DEPUTY SECRETARY FOR DEVELOPMENTAL DISABILITIES ADMINISTRATION (EXEC IX) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-006188-0002",
-      "title": "Communications Director (ADMINISTRATOR VII)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$99,442.00 - $156,822.00/year",
-      "salary_min": 99442,
-      "track": "Communications / External Affairs",
-      "fit": 99,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=006188&R3=0002",
-      "req": "26-006188-0002",
-      "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Leverages your communications education and executive/public communications experience."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "project management",
-        "strategy",
-        "public engagement",
-        "strategic communications",
-        "chief of staff",
-        "stakeholder",
-        "contracts",
-        "analytics"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Communications Director (ADMINISTRATOR VII) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-003184-0012",
-      "title": "Senior Data Analyst and Data Architect (ADMINISTRATOR V) (Office of Equity and Transformation)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$87,253.00 with the potential to grow up to $137,603.00/year over time.",
-      "salary_min": 87253,
-      "track": "Technology / IT Operations",
-      "fit": 99,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=003184&R3=0012",
-      "req": "26-003184-0012",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Uses your Power BI/dashboard development and performance-reporting skills."
-      ],
-      "gaps": [
-        "SAP is mentioned and is not currently listed on your résumé."
-      ],
-      "keywords": [
-        "operations",
-        "continuous improvement",
-        "performance management",
-        "contracts",
-        "power bi",
-        "dashboard",
-        "data analysis",
-        "analytics",
-        "it operations"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Senior Data Analyst and Data Architect (ADMINISTRATOR V) (Office of Equity and Transformation) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-005476-0032",
-      "title": "Procurement Coordinator (Program Manager I)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$81,750.00 - $107,875.00/year",
-      "salary_min": 81750,
-      "track": "Program / Project",
-      "fit": 96,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005476&R3=0032",
-      "req": "26-005476-0032",
-      "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Uses your established SharePoint administration and collaboration experience."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "program manager",
-        "continuous improvement",
-        "stakeholder",
-        "contracts",
-        "contract management",
-        "sharepoint"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Procurement Coordinator (Program Manager I) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-002420-0006",
-      "title": "HEALTH POLICY ANALYST ADVANCED, SPECIAL ASSISTANT (HEALTH POLICY ANALYST ADVANCED)",
-      "company": "State of Maryland",
-      "location": "Baltimore City Telework Eligible Yes Go Back Apply View Benefits",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$81,750.00 - $105,759.00/year, with potential growth to $128,924.00/year",
-      "salary_min": 81750,
-      "track": "Healthcare / Public Health",
-      "fit": 90,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002420&R3=0006",
-      "req": "26-002420-0006",
+      "salary": "$135,000–$165,000",
+      "salary_min": 135000,
+      "track": "Operations Leadership",
+      "fit": 76,
+      "source": "Remote OK public job feed",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+      "req": "",
       "why": [
         "Strong overlap with your senior operations leadership and process-improvement background.",
         "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
@@ -178,141 +32,13 @@
       ],
       "keywords": [
         "operations",
-        "process improvement",
-        "public health",
+        "performance measurement",
         "stakeholder",
-        "contracts"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the HEALTH POLICY ANALYST ADVANCED, SPECIAL ASSISTANT (HEALTH POLICY ANALYST ADVANCED) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-005483-0053",
-      "title": "Director, Veterans Home Program (Program Manager Senior II)",
-      "company": "State of Maryland",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$113,157.00 - $178,453.00/year",
-      "salary_min": 113157,
-      "track": "Healthcare / Public Health",
-      "fit": 83,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=005483&R3=0053",
-      "req": "26-005483-0053",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Connects well with your healthcare, population-health, and community-health background."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "operations",
-        "program manager",
-        "stakeholder",
-        "contracts"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Director, Veterans Home Program (Program Manager Senior II) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-007735-0005",
-      "title": "Special Assistant to the Assistant Secretary (Administrator IV)",
-      "company": "authority, qualifications and State",
-      "location": "Maryland",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$81,750 - $128,924/year (based on agency authority, qualifications and State salary rules)",
-      "salary_min": 81750,
-      "track": "Healthcare / Public Health",
-      "fit": 76,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=007735&R3=0005",
-      "req": "26-007735-0005",
-      "why": [
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience.",
-        "Connects well with your healthcare, population-health, and community-health background."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "project management",
-        "stakeholder",
-        "contracts",
-        "data analysis"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Special Assistant to the Assistant Secretary (Administrator IV) opportunity with authority, qualifications and State because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "remoteok-1139449",
-      "title": "Fraud Ops Analyst",
-      "company": "Sardine",
-      "location": "US Only",
-      "work_mode": "Remote",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$95,000–$120,000",
-      "salary_min": 95000,
-      "track": "Operations Leadership",
-      "fit": 67,
-      "source": "Remote OK public job feed",
-      "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
-      "req": "",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Connects well with your healthcare, population-health, and community-health background."
-      ],
-      "gaps": [
-        "This is a stretch match; review the mandatory qualifications carefully before applying."
-      ],
-      "keywords": [
-        "operations",
-        "strategy",
-        "stakeholder",
+        "vendor management",
         "analytics"
       ],
       "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Fraud Ops Analyst opportunity with Sardine because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    },
-    {
-      "id": "md-26-002072-0001",
-      "title": "OCCUPATIONAL SAFETY AND HEALTH COMPLIANCE OFFICER ADV (Internal Promotional Opportunity)",
-      "company": "State of Maryland",
-      "location": "Baltimore County Go Back Apply View Benefits Introduction",
-      "work_mode": "See posting",
-      "posted": "2026-12-23",
-      "verified_fresh": true,
-      "salary": "$81,750.00 -$105,759 with potential growth up to $128,924.00/year",
-      "salary_min": 81750,
-      "track": "Operations Leadership",
-      "fit": 66,
-      "source": "State of Maryland official careers",
-      "url": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002072&R3=0001",
-      "req": "26-002072-0001",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Connects well with your healthcare, population-health, and community-health background."
-      ],
-      "gaps": [
-        "This is a stretch match; review the mandatory qualifications carefully before applying."
-      ],
-      "keywords": [
-        "operations",
-        "contracts"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the OCCUPATIONAL SAFETY AND HEALTH COMPLIANCE OFFICER ADV (Internal Promotional Opportunity) opportunity with State of Maryland because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
+      "cover": "I am interested in the Senior Security Engineer opportunity with Think Ahead because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
       "status": "New"
     }
   ]
