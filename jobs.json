@@ -1,45 +1,10 @@
 {
-  "generated_at": "2026-12-25T19:05:33.458124+00:00",
+  "generated_at": "2026-12-26T17:52:28.743946+00:00",
   "criteria": {
     "freshness_hours": 48,
     "salary_floor": 75000,
     "defense_and_elevated_clearance_roles": "excluded",
     "max_results": 10
   },
-  "jobs": [
-    {
-      "id": "remoteok-1139489",
-      "title": "Senior Security Engineer",
-      "company": "Think Ahead",
-      "location": "US Only",
-      "work_mode": "Remote",
-      "posted": "2026-12-24",
-      "verified_fresh": true,
-      "salary": "$135,000–$165,000",
-      "salary_min": 135000,
-      "track": "Operations Leadership",
-      "fit": 76,
-      "source": "Remote OK public job feed",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
-      "req": "",
-      "why": [
-        "Strong overlap with your senior operations leadership and process-improvement background.",
-        "Relevant to your 10+ years of program management, planning, reporting, and cross-functional coordination.",
-        "Matches your project-management, scheduling, stakeholder, and executive-reporting experience."
-      ],
-      "gaps": [
-        "No obvious clearance or defense requirement was detected; still review mandatory qualifications before applying."
-      ],
-      "keywords": [
-        "operations",
-        "performance measurement",
-        "stakeholder",
-        "vendor management",
-        "analytics"
-      ],
-      "summary": "Senior operations and program management leader with 10+ years of experience across federal civilian operations, healthcare, workforce development, community engagement, contracts, dashboards, performance improvement, and executive support. Skilled in cross-functional project execution, stakeholder management, data-driven reporting, SharePoint, Power BI, Excel, SOP development, and continuous improvement.",
-      "cover": "I am interested in the Senior Security Engineer opportunity with Think Ahead because it aligns with my background in operations, program and project management, stakeholder coordination, performance improvement, and executive-level support. My experience spans federal civilian operations, healthcare, workforce development, community initiatives, and data-driven organizational improvement.",
-      "status": "New"
-    }
-  ]
+  "jobs": []
 }
